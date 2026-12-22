@@ -5,7 +5,7 @@ Turning coffee into code and data into stories ;)
 📍 Nagpur, India
 
 🎮 My portfolio has a mini-game in it. Yes, really — go play Fruit Run:
-**[vedanttembhare92.github.io/vedant-portfolio](https://vedanttembhare92.github.io/vedant-portfolio/)**
+**[vedanttembhare.is-a.dev](https://vedanttembhare.is-a.dev)**
 
 ### Things I play with
 Python · SQL · Pandas / NumPy · Power BI · Advanced Excel
@@ -21,4 +21,4 @@ Data cleaning, EDA, statistics, machine learning, data visualisation — and lat
 - [Instagram](https://www.instagram.com/vedanttembhare_/)
 - vedanttembhare72@gmail.com
 
-🎧 On repeat: [Too Many Nights — Metro Boomin, Future, Don Toliver](https://open.spotify.com/track/2Hh3ETdQKrmSI3QS0hme7g)
+🎧 On repeat: [Too Many Nights — Metro Boomin, Future, Don Toliver](https://open.spotify.com/track/2Hh3ETdQKrm
