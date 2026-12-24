@@ -2,7 +2,7 @@
 
 Turning coffee into code and data into stories ;)
 
-📍 Nagpur, India
+📍 Ngp, India
 
 🎮 My portfolio has a mini-game in it. Yes, really — go play Fruit Run:
 **[vedanttembhare.is-a.dev](https://vedanttembhare.is-a.dev)**
@@ -21,4 +21,4 @@ Data cleaning, EDA, statistics, machine learning, data visualisation — and lat
 - [Instagram](https://www.instagram.com/vedanttembhare_/)
 - vedanttembhare72@gmail.com
 
-🎧 On repeat: [Too Many Nights — Metro Boomin, Future, Don Toliver](https://open.spotify.com/track/2Hh3ETdQKrm
+🎧 On repeat: [Bloom — Matilda Mann](https://open.spotify.com/track/53Mq10qpih00CLPph20MVp)
